@@ -53,6 +53,36 @@ const reviews = [
     text: "Very satisfied with their lift modernization work. They upgraded our old elevator with better safety, smooth door operation, and improved ride quality.",
     img: "/reviewers/mohammed_arif.png",
   },
+  {
+    name: "Venkat Subbaiah",
+    role: "Managing Director, Subbaiah Group of Institutions",
+    place: "Rajampet",
+    time: "6 months ago",
+    top: "68%",
+    left: "76%",
+    text: "Very pleased with the heavy-duty elevator installation at our new college building. Amardip Elevators delivered top-notch safety compliance and smooth passenger transit.",
+    img: "/reviewers/venkat_subbaiah.png",
+  },
+  {
+    name: "Anand Krishna",
+    role: "Chief Consultant, Krishna Ortho Clinic",
+    place: "Jammalamadugu",
+    time: "1 month ago",
+    top: "20%",
+    left: "26%",
+    text: "Our hospital elevator requires 24/7 reliability for stretcher transportation. The team installed a silent, spacious, and highly efficient lift system that patient care relies on daily.",
+    img: "/reviewers/anand_krishna.png",
+  },
+  {
+    name: "Sandhya Rani",
+    role: "Residential Architect & Designer",
+    place: "Vempalli",
+    time: "3 months ago",
+    top: "54%",
+    left: "44%",
+    text: "Superb styling and customizations on the glass capsule lift. They integrated it perfectly into our luxury duplex layout. Highly recommend their design consulting team.",
+    img: "/reviewers/sandhya_rani.png",
+  },
 ];
 
 export default function KadapaReviewsMap() {
